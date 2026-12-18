@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.huraira.net.ico",
     "slug": "huraira",
     "status": "up",
-    "uptime": "99.65%",
+    "uptime": "99.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.65%",
-    "time": 520,
-    "timeDay": 1473,
-    "timeWeek": 1299,
-    "timeMonth": 1231,
-    "timeYear": 520,
+    "uptimeYear": "99.66%",
+    "time": 523,
+    "timeDay": 1306,
+    "timeWeek": 1341,
+    "timeMonth": 1236,
+    "timeYear": 523,
     "dailyMinutesDown": {
       "2026-11-11": 1142
     }
